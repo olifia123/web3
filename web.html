@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio Olifia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">Olifia.</h2>
+        <ul>
+            <li onclick="showPage('about')">Tentang Aku</li>
+            <li onclick="showPage('hobby')">Hobi & Keseharian</li>
+            <li onclick="showPage('quotes')">Quotes</li>
+            <li onclick="showPage('kritik')">Kritik & Saran</li>
+        </ul>
+
+        <button class="toggle-btn" onclick="toggleTheme()">🌙 Dark</button>
+    </nav>
+
+    <!-- ABOUT PAGE -->
+    <section id="about" class="page active">
+        <h1>Tentang Aku</h1>
+        <div class="card">
+            <p><strong>Nama:</strong> Olifia Mathelda Helvena Ramat</p>
+            <p><strong>Umur:</strong> 17 tahun</p>
+            <p><strong>TTL:</strong> Balikpapan, 26 Oktober 2008</p>
+            <p><strong>Alamat:</strong> Jalan Pemuda</p>
+
+            <div class="foto-wrap">
+                <img src="olifia.jpeg" alt="Foto Olifia">
+                <p>— Olifia Mathelda Helvena Ramat —</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOBBY PAGE -->
+    <section id="hobby" class="page">
+        <h1>Hobiku & Keseharianku</h1>
+        <div class="card">
+            <h3>Hobiku:</h3>
+            <ul>
+                <li>Tidur</li>
+                <li>Mencuci piring</li>
+            </ul>
+
+            <h3>Keseharianku:</h3>
+            <ul>
+                <li>Cuci piring</li>
+                <li>Tidur</li>
+                <li>Main HP</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- QUOTES PAGE -->
+    <section id="quotes" class="page">
+        <h1>Quotes Inspiratif</h1>
+        <div class="card"><p>"Jangan bandingkan perjalananmu dengan orang lain."</p></div>
+        <div class="card"><p>"Kamu tidak harus sempurna, cukup berkembang."</p></div>
+        <div class="card"><p>"Istirahat bukan berarti menyerah."</p></div>
+    </section>
+
+    <!-- KRITIK PAGE -->
+    <section id="kritik" class="page">
+        <h1>Kritik & Saran</h1>
+        <div class="card">
+            <textarea id="pesan" placeholder="Tulis kritik & saran..."></textarea>
+            <button onclick="kirim()">Kirim</button>
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
